@@ -1,0 +1,12 @@
+[project]
+name = "uvplay"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "pytest>=8.3.5",
+    "requests>=2.32.4",
+    "rich>=14.3.0",
+]
