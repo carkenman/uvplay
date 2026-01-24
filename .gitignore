@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# ignore all direnv state...
+.direnv/*
+# ...but keep our example helper scripts
+!.direnv/bin/
+!.direnv/bin/*
+
