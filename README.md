@@ -2,6 +2,14 @@
 
 A tiny sandbox project for learning **uv** (Python project/env management) and **direnv** (auto project environment on `cd`).
 
+## Clone existing repo
+
+```bash
+git clone https://github.com/carkenman/uvplay.git
+cd uvplay
+uv sync
+```
+
 ## Prereqs
 
 ### Install uv
@@ -17,7 +25,7 @@ uv --version
 sudo apt install python-is-python3
 ```
 
-### Install direnv (optional)
+### Install direnv
 
 ```bash
 sudo apt update
@@ -37,13 +45,6 @@ source ~/.bashrc
 direnv --version
 ```
 
-## Setup
-
-```bash
-uv init
-uv add requests beautifulsoup4 rich
-uv add --dev pytest
-```
 
 ## Run
 
@@ -67,7 +68,7 @@ Verbose output:
 uv run pytest -v
 ```
 
-## Direnv helpers (optional)
+## Direnv helpers
 
 This repo includes a `.envrc` that adds a local `bin/` to your PATH.
 
@@ -94,5 +95,5 @@ cd .. && cd -
 ## Notes
 
 * `uv` creates an isolated, reproducible env per project.
-* `direnv` is optional — it just makes a few convenience commands available automatically.
+* `direnv` just makes a few convenience commands available automatically.
 
